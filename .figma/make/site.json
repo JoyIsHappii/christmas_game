@@ -1,0 +1,10 @@
+{
+  "description": "Play a festive pixel-art arcade game as Santa, delivering presents through snowy skies, dodging obstacles, and chasing a high score.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
